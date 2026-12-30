@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="Rustle. Your music, without the weight.">
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif }
+    .bar { fill: #e8844a; transform-origin: 0 210px; animation: beat 1.6s ease-in-out infinite alternate }
+    .far { fill: #3a2a20 }
+    @keyframes beat { from { transform: scaleY(.28) } to { transform: scaleY(1) } }
+    @media (prefers-reduced-motion: reduce) { .bar { animation: none } }
+  </style>
+  <rect width="1280" height="420" rx="28" fill="#15110e"/>
+  <g>
+    <rect class="bar far" x="700" y="150" width="22" height="120" rx="11" style="animation-delay:-.2s"/>
+    <rect class="bar far" x="738" y="110" width="22" height="200" rx="11" style="animation-delay:-1.1s"/>
+    <rect class="bar" x="776" y="130" width="22" height="160" rx="11" style="animation-delay:-.6s"/>
+    <rect class="bar" x="814" y="80" width="22" height="260" rx="11" style="animation-delay:-1.5s"/>
+    <rect class="bar" x="852" y="120" width="22" height="180" rx="11" style="animation-delay:-.9s"/>
+    <rect class="bar" x="890" y="60" width="22" height="300" rx="11" style="animation-delay:-.3s"/>
+    <rect class="bar" x="928" y="100" width="22" height="220" rx="11" style="animation-delay:-1.3s"/>
+    <rect class="bar" x="966" y="70" width="22" height="280" rx="11" style="animation-delay:-.7s"/>
+    <rect class="bar" x="1004" y="125" width="22" height="170" rx="11" style="animation-delay:-1.8s"/>
+    <rect class="bar" x="1042" y="90" width="22" height="240" rx="11" style="animation-delay:-.1s"/>
+    <rect class="bar" x="1080" y="140" width="22" height="140" rx="11" style="animation-delay:-1.2s"/>
+    <rect class="bar far" x="1118" y="115" width="22" height="190" rx="11" style="animation-delay:-.5s"/>
+    <rect class="bar far" x="1156" y="155" width="22" height="110" rx="11" style="animation-delay:-1.6s"/>
+  </g>
+  <text x="84" y="216" fill="#fff" font-size="132" font-weight="700" letter-spacing="-3">Rustle</text>
+  <text x="90" y="276" fill="#c9bfb7" font-size="32">Your music, without the weight.</text>
+</svg>
