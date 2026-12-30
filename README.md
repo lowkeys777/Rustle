@@ -21,7 +21,8 @@
 ## Why Rustle
 
 - **A library that really disappears.** One button in the top bar, or `Ctrl+B`, hides it completely. No leftover strip of icons.
-- **With or without Premium.** Full songs either way. Without Premium, Spotify plays its normal ads.
+- **Light.** With Premium, Rustle plays music without a web view: about 140 MB while playing, player included.
+- **With or without Premium.** Full songs either way. Without Premium, you get Spotify's web player with its normal ads.
 - **Equalizer.** Eight bands and ready-made settings, from more bass to clearer voices.
 - **Choose your output.** Send the music to your headphones and leave everything else on the speakers.
 - **Your colours.** Pick a ready-made set, or choose your own accent and background.
@@ -34,25 +35,29 @@
 
 ## Two views
 
-|  | Web player | Rustle's own view |
+|  | Rustle's own view | Web player |
 | --- | --- | --- |
-| Who can use it | Everyone | Premium, and on the guest list |
-| Spotify app needed | No | No |
+| Who can use it | Premium, and on the guest list or with your own app ID | Everyone |
+| Spotify app needed | Once, to pick Rustle on your phone or computer | No |
 | Full songs | Yes | Yes |
-| Ads | Without Premium, Spotify's normal ads | None |
+| Ads | None | Without Premium, Spotify's normal ads |
 | Equalizer and output | Yes | Yes |
-| Looks like | Spotify's web player in your colours | The pictures on this page |
+| Web view | Only while the equalizer is on, about 100 MB more | Always |
+| Looks like | The pictures on this page | Spotify's web player in your colours |
 
-**Log in with Spotify** opens the web player. It is Spotify's own page inside Rustle, so it works for every account. Rustle never skips or mutes ads.
+**Log in with Spotify** opens Rustle's own view. **No Premium? Use Spotify's web player** opens Spotify's own page inside Rustle, which works for every account. Rustle never skips or mutes ads.
 
 ## Get started
 
 1. Download [`RustleSetup.exe`](https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe), open it and choose **Install**.
-2. Press **Log in with Spotify** and log in on Spotify's own page.
-3. Pick a song.
+2. With Premium, press **Log in with Spotify**. Without it, choose **No Premium? Use Spotify's web player** and you are done.
+3. Pick a song. The first time, Rustle guides you through three steps:
+   - **Download the player.** It is [Soloist](https://developer.spotify.com/documentation/soloist), Spotify's own small player.
+   - **Make your key** on [Spotify's page](https://developer.spotify.com/dashboard/soloist). It needs Premium and is only for you, so never share it.
+   - **Pick Rustle once** in the device list of the Spotify app on your phone, in the same Wi-Fi.
 
 > [!NOTE]
-> Rustle's own view is optional. Spotify only allows a few people per small app there, so lowkeys777 has to add you first. With Premium you can also create your own app at [developer.spotify.com](https://developer.spotify.com/dashboard) and use its ID.
+> Spotify only allows a few people per small app, so lowkeys777 has to add you before you can log in to Rustle's own view. You can also create your own app at [developer.spotify.com](https://developer.spotify.com/dashboard) and use its ID.
 
 <details>
 <summary><b>Windows says it protected my PC</b></summary>
@@ -60,6 +65,15 @@
 <br>
 
 The installer is not signed with a paid certificate, so Windows does not know it yet. If you downloaded it from this page, choose **More info** and then **Run anyway**.
+
+</details>
+
+<details>
+<summary><b>My phone does not show Rustle</b></summary>
+
+<br>
+
+Rustle must be waiting for your phone, and both must be in the same Wi-Fi. If Windows asks about network access for **soloist**, allow it. Turn off any VPN on the phone, close the Spotify app completely and open it again. On an iPhone, Spotify also needs permission under Settings, Privacy & Security, **Local Network**.
 
 </details>
 
