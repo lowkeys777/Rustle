@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/written%20in-Rust-e8844a?style=for-the-badge&labelColor=15110e" alt="Written in Rust">
 </p>
 
-<h3 align="center">A small, fast desktop player for your Spotify library.</h3>
+<h3 align="center">Spotify on your desktop, without the Spotify app.</h3>
 
 <p align="center">
   <a href="https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe"><b>Download for Windows</b></a>
@@ -21,37 +21,38 @@
 ## Why Rustle
 
 - **A library that really disappears.** One button in the top bar, or `Ctrl+B`, hides it completely. No leftover strip of icons.
-- **Light.** The window opens in about half a second and uses next to no processor time.
+- **With or without Premium.** Full songs either way. Without Premium, Spotify plays its normal ads.
+- **Equalizer.** Eight bands and ready-made settings, from more bass to clearer voices.
+- **Choose your output.** Send the music to your headphones and leave everything else on the speakers.
 - **Your colours.** Pick a ready-made set, or choose your own accent and background.
 - **Controls in the taskbar.** Hover over Rustle in the taskbar to go back, pause or skip.
 - **Updates itself.** A new version shows up as a button. One click and you have it.
 
-| Library hidden | Your colours |
+| Library hidden | Equalizer |
 | :---: | :---: |
-| ![The library is gone](hidden.png) | ![Choosing colours](colours.png) |
+| ![The library is gone](hidden.png) | ![The equalizer](sound.png) |
 
-## With and without Premium
+## Two views
 
-|  | Premium | Free |
+|  | Web player | Rustle's own view |
 | --- | --- | --- |
-| Full songs | Yes, inside Rustle | Yes, through your Spotify app |
-| Ads | None | Spotify's normal ads |
-| Playlists, liked songs, search | Yes | Yes |
-| Spotify app needed | No | Yes, installed and logged in |
-| Volume | In Rustle | In the Spotify app |
+| Who can use it | Everyone | Premium, and on the guest list |
+| Spotify app needed | No | No |
+| Full songs | Yes | Yes |
+| Ads | Without Premium, Spotify's normal ads | None |
+| Equalizer and output | Yes | Yes |
+| Looks like | Spotify's web player in your colours | The pictures on this page |
 
-Without Premium, Rustle works as a remote control: your own Spotify app plays the music, and Rustle tells it what to play. Rustle never skips or mutes ads. There is a short gap between songs.
+**Log in with Spotify** opens the web player. It is Spotify's own page inside Rustle, so it works for every account. Rustle never skips or mutes ads.
 
 ## Get started
 
 1. Download [`RustleSetup.exe`](https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe), open it and choose **Install**.
-2. Press **Log in with Spotify** and approve it in your browser. Rustle never sees your password.
+2. Press **Log in with Spotify** and log in on Spotify's own page.
 3. Pick a song.
 
-> [!IMPORTANT]
-> **Rustle has a guest list.** Spotify only allows a few people per small app, so lowkeys777 has to add your name and Spotify email first. If Rustle says you are not on the list, ask to be added and log in again.
->
-> You have Premium? Then you can also create your own app at [developer.spotify.com](https://developer.spotify.com/dashboard) and choose **Use my own Spotify app ID** on the login screen.
+> [!NOTE]
+> Rustle's own view is optional. Spotify only allows a few people per small app there, so lowkeys777 has to add you first. With Premium you can also create your own app at [developer.spotify.com](https://developer.spotify.com/dashboard) and use its ID.
 
 <details>
 <summary><b>Windows says it protected my PC</b></summary>
@@ -85,5 +86,5 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 
 <p align="center">
   <sub>Rustle is an independent project. It is not made, approved or sponsored by Spotify.<br>
-  Spotify is a trademark of Spotify AB. The screenshots show made-up songs.</sub>
+  Spotify is a trademark of Spotify AB.</sub>
 </p>
