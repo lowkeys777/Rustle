@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e" alt="Newest version"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.0" alt="Newest version"></a>
   <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=for-the-badge&color=e8844a&labelColor=15110e" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-11-e8844a?style=for-the-badge&labelColor=15110e" alt="Windows 11">
   <img src="https://img.shields.io/badge/written%20in-Rust-e8844a?style=for-the-badge&labelColor=15110e" alt="Written in Rust">
