@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.1" alt="Newest version"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.5" alt="Newest version"></a>
   <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=for-the-badge&color=e8844a&labelColor=15110e" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-11-e8844a?style=for-the-badge&labelColor=15110e" alt="Windows 11">
   <img src="https://img.shields.io/badge/written%20in-Rust-e8844a?style=for-the-badge&labelColor=15110e" alt="Written in Rust">
@@ -23,6 +23,7 @@
 - **A library that really disappears.** One button in the top bar, or `Ctrl+B`, hides it completely. No leftover strip of icons.
 - **Works the way you know it.** Library on the left, music in the middle, queue on the right and the player below.
 - **Save songs.** The plus next to a song puts it into your Liked songs. The menu adds it to a playlist.
+- **Search, and keep listening.** Find songs, artists, albums and playlists. Results show up while you type, and your recent searches are one click away. Play a song you found or played lately, and similar songs follow.
 - **A queue you control.** Add songs, jump ahead, or remove one with a single click.
 - **Light.** With Premium, Rustle plays music without a web view. It takes about 140 to 190 MB while playing, player included.
 - **With or without Premium.** Full songs either way. Without Premium, you get Spotify's web player with its normal ads.
@@ -107,6 +108,7 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 | `Space` | Play or pause |
 | `Ctrl` `←` / `Ctrl` `→` | Previous or next song |
 | `Alt` `←` / `Alt` `→` | Back or forward |
+| Side buttons of the mouse | Back or forward |
 | Right-click a song | Queue, playlists and album |
 
 ---
