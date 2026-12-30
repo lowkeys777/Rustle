@@ -16,12 +16,15 @@
   &nbsp;·&nbsp; about 10 MB &nbsp;·&nbsp; no admin rights needed
 </p>
 
-![Rustle playing a playlist](playing.png)
+![Liked songs in Rustle](playing.png)
 
 ## Why Rustle
 
 - **A library that really disappears.** One button in the top bar, or `Ctrl+B`, hides it completely. No leftover strip of icons.
-- **Light.** With Premium, Rustle plays music without a web view: about 140 MB while playing, player included.
+- **Works the way you know it.** Library on the left, music in the middle, queue on the right and the player below.
+- **Save songs.** The plus next to a song puts it into your Liked songs. The menu adds it to a playlist.
+- **A queue you control.** Add songs, jump ahead, or remove one with a single click.
+- **Light.** With Premium, Rustle plays music without a web view. It takes about 140 to 190 MB while playing, player included.
 - **With or without Premium.** Full songs either way. Without Premium, you get Spotify's web player with its normal ads.
 - **Equalizer.** Eight bands and ready-made settings, from more bass to clearer voices.
 - **Choose your output.** Send the music to your headphones and leave everything else on the speakers.
@@ -31,7 +34,7 @@
 
 | Library hidden | Equalizer |
 | :---: | :---: |
-| ![The library is gone](hidden.png) | ![The equalizer](sound.png) |
+| ![The start page with the library gone](hidden.png) | ![The equalizer](sound.png) |
 
 ## Two views
 
@@ -78,6 +81,15 @@ Rustle must be waiting for your phone, and both must be in the same Wi-Fi. If Wi
 </details>
 
 <details>
+<summary><b>Rustle asks for permission when I save a song</b></summary>
+
+<br>
+
+If you logged in before version 0.7, Rustle could only read your library. Press **Allow it** and agree on Spotify's page. Rustle then saves the song, and you are not asked again.
+
+</details>
+
+<details>
 <summary><b>How do I remove it?</b></summary>
 
 <br>
@@ -95,6 +107,7 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 | `Space` | Play or pause |
 | `Ctrl` `←` / `Ctrl` `→` | Previous or next song |
 | `Alt` `←` / `Alt` `→` | Back or forward |
+| Right-click a song | Queue, playlists and album |
 
 ---
 
