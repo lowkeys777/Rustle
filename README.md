@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.0" alt="Newest version"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.1" alt="Newest version"></a>
   <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=for-the-badge&color=e8844a&labelColor=15110e" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Windows-11-e8844a?style=for-the-badge&labelColor=15110e" alt="Windows 11">
   <img src="https://img.shields.io/badge/written%20in-Rust-e8844a?style=for-the-badge&labelColor=15110e" alt="Written in Rust">
@@ -45,7 +45,7 @@
 | Full songs | Yes | Yes |
 | Ads | None | Without Premium, Spotify's normal ads |
 | Equalizer and output | Yes | Yes |
-| Web view | Only while the equalizer is on, about 100 MB more | Always |
+| Web view | Only while the equalizer is on, about 100 MB more | Always, and it uses less memory while you do something else |
 | Looks like | The pictures on this page | Spotify's web player in your colours |
 
 **Log in with Spotify** opens Rustle's own view. **No Premium? Use Spotify's web player** opens Spotify's own page inside Rustle, which works for every account. Rustle never skips or mutes ads.
