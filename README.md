@@ -85,6 +85,7 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 ---
 
 <p align="center">
-  <sub>Rustle is an independent project. It is not made, approved or sponsored by Spotify.<br>
+  <sub>Made by <a href="https://github.com/lowkeys777">lowkeys777</a> with <a href="https://claude.com/claude-code">Claude</a>.<br>
+  Rustle is an independent project. It is not made, approved or sponsored by Spotify.<br>
   Spotify is a trademark of Spotify AB.</sub>
 </p>
