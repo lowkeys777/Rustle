@@ -31,7 +31,7 @@
   <img src="card-output.svg" width="400" alt="Pick where it plays. Music on the headphones, and everything else stays on the speakers.">
   <img src="card-colours.svg" width="400" alt="Your colours. Nine ready-made sets, or your own accent and background.">
   <img src="card-light.svg" width="400" alt="Light on memory. About 140 to 190 MB while music plays with Premium, Spotify's player included.">
-  <img src="card-keys.svg" width="400" alt="Controls in the taskbar. Hover over Rustle in the taskbar to go back, pause or skip.">
+  <img src="card-keys.svg" width="400" alt="Media keys just work. Skip, pause and rewind from your keyboard, in any program, or from the taskbar.">
 </p>
 
 **And also:** the plus next to a song saves it to your Liked songs, and the menu adds it to a playlist. Rustle works with or without Premium. A new version shows up as a button, and one click installs it.
@@ -110,6 +110,8 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 | `Ctrl` `K` | Search |
 | `Space` | Play or pause |
 | `Ctrl` `←` / `Ctrl` `→` | Previous or next song |
+| `Shift` `←` / `Shift` `→` | 10 seconds back or forward |
+| Media keys | Play, pause, next and previous, from any program |
 | `Alt` `←` / `Alt` `→` | Back or forward |
 | Side buttons of the mouse | Back or forward |
 | Right-click a song | Queue, playlists and album |
