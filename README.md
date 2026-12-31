@@ -2,42 +2,45 @@
   <img src="banner.svg" alt="Rustle. Your music, without the weight." width="100%">
 </p>
 
-<p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="https://img.shields.io/github/v/release/lowkeys777/Rustle?style=for-the-badge&label=version&color=e8844a&labelColor=15110e&for=0.7.5" alt="Newest version"></a>
-  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=for-the-badge&color=e8844a&labelColor=15110e" alt="Downloads"></a>
-  <img src="https://img.shields.io/badge/Windows-11-e8844a?style=for-the-badge&labelColor=15110e" alt="Windows 11">
-  <img src="https://img.shields.io/badge/written%20in-Rust-e8844a?style=for-the-badge&labelColor=15110e" alt="Written in Rust">
-</p>
-
 <h3 align="center">Spotify on your desktop, without the Spotify app.</h3>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe"><b>Download for Windows</b></a>
-  &nbsp;·&nbsp; about 10 MB &nbsp;·&nbsp; no admin rights needed
+  <a href="https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe"><img src="download.svg" alt="Download for Windows" width="330"></a>
 </p>
 
-![Liked songs in Rustle](playing.png)
+<p align="center">
+  <a href="#features"><img src="nav-features.svg" alt="Features" height="38"></a>
+  <a href="#get-started"><img src="nav-start.svg" alt="Get started" height="38"></a>
+  <a href="#shortcuts"><img src="nav-keys.svg" alt="Shortcuts" height="38"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="nav-new.svg" alt="What is new in the latest version" height="38"></a>
+</p>
 
-## Why Rustle
+<p align="center"><sub>About 10 MB. For Windows 11. No admin rights needed. Written in Rust.</sub></p>
 
-- **A library that really disappears.** One button in the top bar, or `Ctrl+B`, hides it completely. No leftover strip of icons.
-- **Works the way you know it.** Library on the left, music in the middle, queue on the right and the player below.
-- **Save songs.** The plus next to a song puts it into your Liked songs. The menu adds it to a playlist.
-- **Search, and keep listening.** Find songs, artists, albums and playlists. Results show up while you type, and your recent searches are one click away. Play a song you found or played lately, and similar songs follow.
-- **A queue you control.** Add songs, jump ahead, or remove one with a single click.
-- **Light.** With Premium, Rustle plays music without a web view. It takes about 140 to 190 MB while playing, player included.
-- **With or without Premium.** Full songs either way. Without Premium, you get Spotify's web player with its normal ads.
-- **Equalizer.** Eight bands and ready-made settings, from more bass to clearer voices.
-- **Choose your output.** Send the music to your headphones and leave everything else on the speakers.
-- **Your colours.** Pick a ready-made set, or choose your own accent and background.
-- **Controls in the taskbar.** Hover over Rustle in the taskbar to go back, pause or skip.
-- **Updates itself.** A new version shows up as a button. One click and you have it.
+<p align="center">
+  <img src="shot-playing.svg" alt="Liked songs in Rustle: the library on the left, the songs in the middle, the playing song on the right" width="100%">
+</p>
 
-| Library hidden | Equalizer |
-| :---: | :---: |
-| ![The start page with the library gone](hidden.png) | ![The equalizer](sound.png) |
+<h2 align="center" id="features">Features</h2>
 
-## Two views
+<p align="center">
+  <img src="card-library.svg" width="400" alt="A library that vanishes. One click and it is gone, without a leftover strip of icons. The same button brings it back.">
+  <img src="card-search.svg" width="400" alt="Search, and keep listening. Results show up while you type. Play a song you found, and similar songs follow.">
+  <img src="card-queue.svg" width="400" alt="A queue you control. Add songs, jump ahead, or throw one out with a single click.">
+  <img src="card-equalizer.svg" width="400" alt="An equalizer. Eight bands and ready-made settings, from more bass to clearer voices.">
+  <img src="card-output.svg" width="400" alt="Pick where it plays. Music on the headphones, and everything else stays on the speakers.">
+  <img src="card-colours.svg" width="400" alt="Your colours. Nine ready-made sets, or your own accent and background.">
+  <img src="card-light.svg" width="400" alt="Light on memory. About 140 to 190 MB while music plays with Premium, Spotify's player included.">
+  <img src="card-keys.svg" width="400" alt="Controls in the taskbar. Hover over Rustle in the taskbar to go back, pause or skip.">
+</p>
+
+**And also:** the plus next to a song saves it to your Liked songs, and the menu adds it to a playlist. Rustle works with or without Premium. A new version shows up as a button, and one click installs it.
+
+<p align="center">
+  <img src="shot-hidden.svg" width="400" alt="The start page with the library gone">
+  <img src="shot-sound.svg" width="400" alt="The equalizer in the settings">
+</p>
+<h2 align="center">Two views</h2>
 
 |  | Rustle's own view | Web player |
 | --- | --- | --- |
@@ -51,7 +54,7 @@
 
 **Log in with Spotify** opens Rustle's own view. **No Premium? Use Spotify's web player** opens Spotify's own page inside Rustle, which works for every account. Rustle never skips or mutes ads.
 
-## Get started
+<h2 align="center" id="get-started">Get started</h2>
 
 1. Download [`RustleSetup.exe`](https://github.com/lowkeys777/Rustle/releases/latest/download/RustleSetup.exe), open it and choose **Install**.
 2. With Premium, press **Log in with Spotify**. Without it, choose **No Premium? Use Spotify's web player** and you are done.
@@ -99,7 +102,7 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 
 </details>
 
-## Shortcuts
+<h2 align="center" id="shortcuts">Shortcuts</h2>
 
 | Keys | What they do |
 | --- | --- |
@@ -111,7 +114,9 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 | Side buttons of the mouse | Back or forward |
 | Right-click a song | Queue, playlists and album |
 
----
+<p align="center">
+  <img src="footer.svg" alt="" width="100%">
+</p>
 
 <p align="center">
   <sub>Made by <a href="https://github.com/lowkeys777">lowkeys777</a> with <a href="https://claude.com/claude-code">Claude</a>.<br>
