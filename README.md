@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=flat&label=downloads&labelColor=070a08&color=2fd06e" alt="Number of downloads" height="34"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=flat&label=downloads&labelColor=070a08&color=2fd06e" alt="Number of downloads" width="164"></a>
 </p>
 
 <p align="center">
