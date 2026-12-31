@@ -1,5 +1,6 @@
 # Draws the round download button of the README. GitHub runs this by itself.
-# The picture lives alone in the branch "counter", so main keeps a clean history.
+# The picture lives alone in the branch "art", so main keeps a clean history.
+# Ad blockers hide pictures with "counter" in their address, so avoid that word.
 name: Download counter
 
 on:
@@ -34,11 +35,11 @@ jobs:
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 $width 84" width="$width" height="84" role="img" aria-label="$text"><style>text{font-family:'Segoe UI Variable Display','Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif}</style><rect width="$width" height="84" rx="42" fill="#070a08"/><circle cx="42" cy="42" r="13" fill="#2fd06e"/><text x="70" y="54" font-size="34" font-weight="600" fill="#fff">$text</text></svg>
           SVG
           echo "$text"
-          if curl -sf "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/counter/downloads.svg" | cmp -s - downloads.svg; then
+          if curl -sf "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/art/downloads.svg" | cmp -s - downloads.svg; then
             echo "Nothing new."
             exit 0
           fi
-          git init -q -b counter
+          git init -q -b art
           git add downloads.svg
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "$text"
-          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" counter
+          git push -q --force "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" art
