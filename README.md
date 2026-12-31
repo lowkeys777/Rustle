@@ -34,7 +34,7 @@
   <img src="pictures/card-keys.svg" width="400" alt="Works with your media keys. Skip, pause and rewind from your keyboard in any program, or from the taskbar.">
 </p>
 
-The plus next to a song saves it to your Liked songs, and the right-click menu adds it to a playlist. When there is a new version, Rustle shows a button that installs it.
+The plus next to a song saves it to your Liked songs. Press it again to add the song to a playlist, or to a new one that you name right there. When there is a new version, Rustle shows a button that installs it.
 
 <p align="center">
   <img src="pictures/shot-hidden.svg" width="400" alt="The start page with the library hidden">
