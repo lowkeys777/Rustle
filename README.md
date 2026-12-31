@@ -9,6 +9,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=flat&label=downloads&labelColor=070a08&color=2fd06e" alt="Number of downloads" height="34"></a>
+</p>
+
+<p align="center">
   <a href="#features"><img src="nav-features.svg" alt="Features" height="38"></a>
   <a href="#get-started"><img src="nav-start.svg" alt="Get started" height="38"></a>
   <a href="#shortcuts"><img src="nav-keys.svg" alt="Shortcuts" height="38"></a>
