@@ -9,14 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://img.shields.io/github/downloads/lowkeys777/Rustle/total?style=flat&label=downloads&labelColor=070a08&color=2fd06e" alt="Number of downloads" width="164"></a>
-</p>
-
-<p align="center">
   <a href="#features"><img src="nav-features.svg" alt="Features" height="38"></a>
   <a href="#get-started"><img src="nav-start.svg" alt="Get started" height="38"></a>
   <a href="#shortcuts"><img src="nav-keys.svg" alt="Shortcuts" height="38"></a>
   <a href="https://github.com/lowkeys777/Rustle/releases/latest"><img src="nav-new.svg" alt="What is new in the latest version" height="38"></a>
+  <a href="https://github.com/lowkeys777/Rustle/releases"><img src="https://raw.githubusercontent.com/lowkeys777/Rustle/counter/downloads.svg" alt="Number of downloads" height="38"></a>
 </p>
 
 <p align="center"><sub>About 10 MB. For Windows 11. No admin rights needed. Written in Rust.</sub></p>
