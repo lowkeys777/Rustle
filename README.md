@@ -34,7 +34,7 @@
   <img src="pictures/card-keys.svg" width="400" alt="Works with your media keys. Skip, pause and rewind from your keyboard in any program, or from the taskbar.">
 </p>
 
-The plus next to a song saves it to your Liked songs. Press it again to add the song to a playlist, or to a new one that you name right there. When there is a new version, Rustle shows a button that installs it.
+The plus next to a song saves it to your Liked songs. Press it again to tick the playlists the song should be in, or to make a new one. When there is a new version, Rustle shows a button that installs it.
 
 <p align="center">
   <img src="pictures/shot-hidden.svg" width="400" alt="The start page with the library hidden">
@@ -52,7 +52,7 @@ Rustle has two views. **Log in with Spotify** opens Rustle's own view. **No Prem
 | Full songs | Yes | Yes |
 | Ads | None | Without Premium, Spotify's normal ads |
 | Equalizer and output | Yes | Yes |
-| Uses a web page | Only while the equalizer is on. It takes about 100 MB more. | Always. It uses less memory while you do something else. |
+| Uses a web page | Only while the equalizer is on. It takes about 125 MB at first and about 35 MB after half a minute. | Always. It hands back the memory it does not need, also while music plays. |
 | Look | The pictures on this page | Spotify's web player in your colours |
 
 Rustle never skips or mutes ads.
