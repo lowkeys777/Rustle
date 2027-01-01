@@ -34,7 +34,7 @@
   <img src="pictures/card-keys.svg" width="400" alt="Works with your media keys. Skip, pause and rewind from your keyboard in any program, or from the taskbar.">
 </p>
 
-The plus next to a song saves it to your Liked songs. Press it again to tick the playlists the song should be in, or to make a new one. When there is a new version, Rustle shows a button that installs it.
+The plus next to a song saves it to your Liked songs. Press it again to tick the playlists the song should be in, or to make a new one. Click the name of an artist to see their picture, top songs and albums. When there is a new version, Rustle shows a button that installs it.
 
 <p align="center">
   <img src="pictures/shot-hidden.svg" width="400" alt="The start page with the library hidden">
@@ -119,7 +119,7 @@ Like any other app: Windows Settings, **Apps**, **Installed apps**, Rustle.
 | Media keys | Play, pause, next and previous in any program |
 | `Alt` `←` / `Alt` `→` | Previous or next page |
 | Side buttons of the mouse | Previous or next page |
-| Right-click a song | Open the menu with queue, playlists and album |
+| Right-click a song | Open the menu with queue, playlists, album and artist |
 
 </div>
 
